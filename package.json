@@ -1,0 +1,50 @@
+{
+  "name": "browser-morse-coder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A visual Morse code keyer and decoder: tap out Morse on one key and watch each letter light up its path through the Morse tree.",
+  "homepage": "https://antekonjevic.github.io/browser-morse-coder/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antekonjevic/browser-morse-coder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/antekonjevic/browser-morse-coder/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "^5.3.0",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "keywords": [
+    "morse",
+    "morse-code",
+    "cw",
+    "keyer",
+    "decoder",
+    "ham-radio",
+    "vue",
+    "web-audio"
+  ],
+  "author": "Ante Konjevic",
+  "license": "MIT"
+}

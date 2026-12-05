@@ -1,0 +1,64 @@
+:root {
+  --bg: #1c0742;
+  --cutout: #1f0848; /* recessed areas inside panels */
+  --panel: #46207c;
+  --panel-raised: #5a2aa6;
+  --violet: #7f52e0; /* traces and outlines */
+  --pink: #f7667f;
+  --text: #f1ecff;
+  --muted: #a996dc;
+  --font-sans:
+    'Montserrat Variable', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+/* Panel with the top-left and bottom-right corners cut off. */
+.hud {
+  --cut: 16px;
+  clip-path: polygon(
+    var(--cut) 0,
+    100% 0,
+    100% calc(100% - var(--cut)),
+    calc(100% - var(--cut)) 100%,
+    0 100%,
+    0 var(--cut)
+  );
+}
+
+/* Short run of slanted stripes used as a decorative accent. */
+.hatch {
+  display: inline-block;
+  width: 56px;
+  height: 9px;
+  background: repeating-linear-gradient(-60deg, var(--pink) 0 3px, transparent 3px 8px);
+}
+
+/* clip-path hides outer outlines, so focus rings are drawn inside the element. */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: -5px;
+}
